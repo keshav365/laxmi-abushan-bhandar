@@ -1,0 +1,16 @@
+{
+  "name": "laxmi-abushan-bhandar",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port=3000 --host=0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview",
+    "clean": "rm -rf dist",
+    "lint": "node --check src/app.js && node --check src/bilingualFlip.js && node --check src/bullion.js && node --check src/creations.js && node --check src/showroom.js && node --check src/maps.js"
+  },
+  "dependencies": {
+    "vite": "^8.3.0"
+  }
+}
